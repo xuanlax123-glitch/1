@@ -1528,8 +1528,13 @@ packages:
       picomatch:
         optional: true
 
+<<<<<<< HEAD
   figlet@1.13.0:
     resolution: {integrity: sha512-gtv594/YXiGqBNyxnz7OcJkFwJ8VHv8nKPQpg6lKNvkAj3tBVI5rP+sapaTQ96EsBl063MNZMGwCjB80ymcnXA==}
+=======
+  figlet@1.13.1:
+    resolution: {integrity: sha512-phF8skzn6b5jMUtb9Tj1gtEyxUpyaVn5sN09NQbz1wmwDczKLPYplaMwzFk5RIhs18zHHWwob6VqAh4Q5OXKQg==}
+>>>>>>> 56ead584349770b842e7b9b13b775435f2f6e497
     engines: {node: '>= 17.0.0'}
     hasBin: true
 
@@ -3721,7 +3726,11 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
+<<<<<<< HEAD
   figlet@1.13.0:
+=======
+  figlet@1.13.1:
+>>>>>>> 56ead584349770b842e7b9b13b775435f2f6e497
     dependencies:
       commander: 14.0.3
 
@@ -4489,7 +4498,11 @@ snapshots:
       '@types/fs-extra': 11.0.4
       base-log-factory: 2.1.4
       blf-debug-appender: 1.0.5
+<<<<<<< HEAD
       figlet: 1.13.0
+=======
+      figlet: 1.13.1
+>>>>>>> 56ead584349770b842e7b9b13b775435f2f6e497
       fs-extra: 11.4.1
       picocolors: 1.1.1
     transitivePeerDependencies:
