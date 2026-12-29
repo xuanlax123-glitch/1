@@ -2082,8 +2082,13 @@ packages:
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
+<<<<<<< HEAD
   schema-utils@4.8.7:
     resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
+=======
+  schema-utils@4.8.8:
+    resolution: {integrity: sha512-wwFYd8/1KlKvV3MV5zGIr0EjWXyex+2OMrtQSDmhtQDLOYeTpW03esDLL5gYpkSeu8umKhz/0yn5XeO5LHV60g==}
+>>>>>>> 1fd8adff539d5632a532486d10435ee874063c1d
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -4206,7 +4211,11 @@ snapshots:
       '@rollup/rollup-win32-x64-msvc': 4.71.1
       fsevents: 2.3.3
 
+<<<<<<< HEAD
   schema-utils@4.8.7(webpack@5.101.3(lightningcss@1.33.0)(postcss@8.5.35)):
+=======
+  schema-utils@4.8.8(webpack@5.101.3(lightningcss@1.33.0)(postcss@8.5.35)):
+>>>>>>> 1fd8adff539d5632a532486d10435ee874063c1d
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
@@ -4276,7 +4285,11 @@ snapshots:
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
+<<<<<<< HEAD
       schema-utils: 4.8.7(webpack@5.101.3(lightningcss@1.33.0)(postcss@8.5.35))
+=======
+      schema-utils: 4.8.8(webpack@5.101.3(lightningcss@1.33.0)(postcss@8.5.35))
+>>>>>>> 1fd8adff539d5632a532486d10435ee874063c1d
       terser: 5.51.4
       webpack: 5.101.3(lightningcss@1.33.0)(postcss@8.5.35)
     optionalDependencies:
@@ -4568,7 +4581,11 @@ snapshots:
       loader-runner: 4.3.2
       mime-types: 2.1.35
       neo-async: 2.6.2
+<<<<<<< HEAD
       schema-utils: 4.8.7(webpack@5.101.3(lightningcss@1.33.0)(postcss@8.5.35))
+=======
+      schema-utils: 4.8.8(webpack@5.101.3(lightningcss@1.33.0)(postcss@8.5.35))
+>>>>>>> 1fd8adff539d5632a532486d10435ee874063c1d
       tapable: 2.3.6
       terser-webpack-plugin: 5.6.1(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.101.3(lightningcss@1.33.0)(postcss@8.5.35))
       watchpack: 2.8.1
