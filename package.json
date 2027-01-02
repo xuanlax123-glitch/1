@@ -60,7 +60,11 @@
     "pinia": "^3.0.4",
     "tailwindcss": "^4.3.5",
     "type-fest": "^4.41.0",
+<<<<<<< HEAD
     "vue": "^3.5.48",
+=======
+    "vue": "^3.5.49",
+>>>>>>> 3afda1c6d1792adaadedc8e421fee8550220779c
     "vue-final-modal": "^4.5.6",
     "zod": "^4.6.7"
   }
